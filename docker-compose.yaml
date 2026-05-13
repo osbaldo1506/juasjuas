@@ -1,0 +1,17 @@
+version: '3'
+
+services:
+  db:
+    container_name: bd_teuskan_system
+    image: postgres:16.1
+    restart: always
+    ports:
+      - 5432:5432
+    environment:
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=postgres
+    volumes:
+      - data:/var/lib/postgresql/data
+
+volumes:
+  data:
